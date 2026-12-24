@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "treefarm",
+  "version": "${version}",
+  "name": "Tree Farm Bot",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.treefarm.TreeFarmClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
